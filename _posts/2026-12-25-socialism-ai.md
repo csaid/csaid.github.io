@@ -10,7 +10,7 @@ The people most concerned about advanced AI tend to be technologists and a small
 
 But the left should be among the most concerned.
 
-For over a century, the socialist movement has fought to give ordinary people more economic power. Much of that power derives from that fact that capital owners need workers. If AI substantially reduces capital's dependence on labor, it could undermine one of the most fundamental sources of working-class power.
+For over a century, the socialist movement has fought to give ordinary people more economic power. Much of that power derives from the simple fact that capital owners need workers. If AI substantially reduces capital's dependence on labor, it could undermine one of the most fundamental sources of working-class power.
 
 I'm not a socialist, but I think there is an unusually strong case for slowing AI development on socialist grounds.
 
