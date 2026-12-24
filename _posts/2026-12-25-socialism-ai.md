@@ -40,15 +40,15 @@ A second major objective for socialists is to increase labor’s share of income
 
 ### What can be done
 
-The graphs above show that changing the future course of AI is more consequential towards socialist objectives than other well-known initiatives. This doesn’t mean that socialists should stop focusing on those other initiatives. It means that these initiatives should be adapted to a world of AI and, more directly, that AI should become the central target of any program to increase the economic power of labor.
+The graphs above show that changing the future course of AI is more consequential to socialist objectives than other well-known initiatives. This doesn’t mean that socialists should stop focusing on those other initiatives. It means that these initiatives should be adapted to a world of AI and, more directly, that AI should become the central target of any program to increase the economic power of labor.
 
 Perhaps one might say it’s unfair to compare narrowly focused initiatives around the minimum wage and debt cancellation to the world-historical, and perhaps inevitable, trajectory of AI. Perhaps socialists are right to focus on tractable problems rather than technological trends that may be beyond our control.
 
 But socialists are an ambitious group. They reject incrementalism and they know how to shift an Overton window. And as Walter Benjamin once [wrote](https://libcom.org/article/concept-history-paralipomena-walter-benjamin), they know that sometimes the most radical thing a passenger can do is pull the emergency brake.
 
-AI policy sits on an Overton window that is just waiting to be thrown open. Just in the last few months proposals that were previously viewed as too radical have started to gain mainstream interest. There are, for example, opportunities to ban RSI (recursive self improvement) or to drastically reduce the amount of compute that AI companies can use to train future models. Bernie Sanders himself has [called](https://www.sanders.senate.gov/op-eds/artificial-intelligence-is-coming-for-the-working-class-we-must-fight-back/) for a nationwide moratorium on data centers. All of this should be on the table.
+AI policy sits on an Overton window that is just waiting to be thrown open. In the last few weeks proposals that were previously viewed as too radical have started to gain mainstream interest. There are, for example, opportunities to ban RSI (recursive self improvement) or to drastically reduce the amount of compute that AI companies can use to train future models. Bernie Sanders himself has [called](https://www.sanders.senate.gov/op-eds/artificial-intelligence-is-coming-for-the-working-class-we-must-fight-back/) for a nationwide moratorium on data centers. All of these are policy objectives that socialists could help lead.
 
-AI is a multitrillion-dollar industry that will revolutionize production and could profoundly disempower the working class. If that’s not the central focus for socialism this century, then I don’t know what is.
+AI could enable a handful of unaccountable, trillion-dollar corporations to profoundly disempower the working class. If that’s not the central focus for socialism this century, then I don’t know what is.
 
 <div class="caption">
 Click [here](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0) for detailed methods.
