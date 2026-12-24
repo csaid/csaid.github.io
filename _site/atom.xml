@@ -4,7 +4,7 @@
  <title>Chris Said</title>
  <link href="http://localhost:4000/atom.xml" rel="self"/>
  <link href="http://localhost:4000/"/>
- <updated>2026-12-24T09:59:39-05:00</updated>
+ <updated>2026-12-24T10:34:20-05:00</updated>
  <id>http://localhost:4000</id>
  <author>
    <name>Chris Said</name>
@@ -21,9 +21,9 @@
 
 &lt;p&gt;But the left should be among the most concerned.&lt;/p&gt;
 
-&lt;p&gt;For over a century, the socialist movement has fought to give ordinary people more economic power. Nothing threatens that more than AI.&lt;/p&gt;
+&lt;p&gt;For over a century, the socialist movement has fought to give ordinary people more economic power. Much of that power derives from that fact that capital owners need workers. If AI substantially reduces capital’s dependence on labor, it could undermine one of the most fundamental sources of working-class power.&lt;/p&gt;
 
-&lt;p&gt;I am not a socialist. But I would like to try, as best I can, to write this essay from the perspective of a socialist.&lt;/p&gt;
+&lt;p&gt;I’m not a socialist, but I think there is an unusually strong case for slowing AI development on socialist grounds.&lt;/p&gt;
 
 &lt;h3 id=&quot;wealth-concentration&quot;&gt;Wealth concentration&lt;/h3&gt;
 
@@ -42,7 +42,7 @@
 
 &lt;h3 id=&quot;labors-share-of-income&quot;&gt;Labor’s share of income&lt;/h3&gt;
 
-&lt;p&gt;A second major objective for socialists is to increase labor’s share of income, so that it is not dominated by capital. Here socialists have focused primarily on unionization, as with the Starbucks and Amazon union drives, and the minimum wage, most famously the &lt;a href=&quot;https://www.cbo.gov/publication/56975&quot;&gt;2021 push for a $15 federal minimum wage&lt;/a&gt;. But as you can see in the chart below, the effect of slow vs rapid AI on labor’s share of income is a couple orders of magnitude larger than either of those initiatives. It is twice the effect that would have been achieved if 1950s union density had been maintained through today. Again, the AI estimate is relatively conservative. For example, &lt;a href=&quot;https://www.anthropic.com/research/working-papers/2026-02&quot;&gt;Korinek&lt;/a&gt; describes a more alarming scenario where labor’s share of income could fall 15 points &lt;em&gt;by 2030.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;A second major objective for socialists is to increase labor’s share of income, so that it is not dominated by capital. Here socialists have focused primarily on unionization, as with the Starbucks and Amazon union drives, and the minimum wage, most famously the &lt;a href=&quot;https://www.cbo.gov/publication/56975&quot;&gt;2021 push for a $15 federal minimum wage&lt;/a&gt;. But as you can see in the chart below, the effect of slow versus rapid AI on labor’s share of income is a couple orders of magnitude larger than either of those initiatives. It is twice the effect that would have been achieved if 1950s union density had been maintained through today. Again, the AI estimate is relatively conservative. For example, &lt;a href=&quot;https://www.anthropic.com/research/working-papers/2026-02&quot;&gt;Korinek&lt;/a&gt; describes a more alarming scenario where labor’s share of income could fall 15 pp &lt;em&gt;by 2030.&lt;/em&gt;&lt;/p&gt;
 
 &lt;div class=&quot;wrapper&quot;&gt;
   &lt;p&gt;&lt;img src=&quot;/assets/2026_socialism_ai/fig_post_labor.png&quot; class=&quot;inner&quot; style=&quot;position:relative border: #222 2px solid; max-width:100%;&quot; /&gt;&lt;/p&gt;
@@ -53,15 +53,19 @@
 
 &lt;h3 id=&quot;what-can-be-done&quot;&gt;What can be done&lt;/h3&gt;
 
-&lt;p&gt;The graphs above show that changing the future course of AI is more impactful towards socialist objectives than other well-known initiatives. This doesn’t mean that socialists should stop focusing on those other initiatives. It means that these initiatives should be adapted to a world of AI and, more directly, that AI should become the central target of any program to increase the economic power of labor.&lt;/p&gt;
+&lt;p&gt;The graphs above show that changing the future course of AI is more consequential towards socialist objectives than other well-known initiatives. This doesn’t mean that socialists should stop focusing on those other initiatives. It means that these initiatives should be adapted to a world of AI and, more directly, that AI should become the central target of any program to increase the economic power of labor.&lt;/p&gt;
 
 &lt;p&gt;Perhaps one might say it’s unfair to compare narrowly focused initiatives around the minimum wage and debt cancellation to the world-historical, and perhaps inevitable, trajectory of AI. Perhaps socialists are right to focus on tractable problems rather than technological trends that may be beyond our control.&lt;/p&gt;
 
 &lt;p&gt;But socialists are an ambitious group. They reject incrementalism and they know how to shift an Overton window. And as Walter Benjamin once &lt;a href=&quot;https://libcom.org/article/concept-history-paralipomena-walter-benjamin&quot;&gt;wrote&lt;/a&gt;, they know that sometimes the most radical thing a passenger can do is pull the emergency brake.&lt;/p&gt;
 
-&lt;p&gt;AI policy sits on an Overton window that is just waiting to be thrown open. Just in the last few months proposals that were previously viewed as too radical have started to gain mainstream interest. There are, for example, opportunities to ban RSI or to drastically reduce the amount of compute that AI companies can use to train future models. Bernie Sanders himself has &lt;a href=&quot;https://www.sanders.senate.gov/op-eds/artificial-intelligence-is-coming-for-the-working-class-we-must-fight-back/&quot;&gt;called&lt;/a&gt; for a nationwide moratorium on data centers. All of this should be on the table.&lt;/p&gt;
+&lt;p&gt;AI policy sits on an Overton window that is just waiting to be thrown open. Just in the last few months proposals that were previously viewed as too radical have started to gain mainstream interest. There are, for example, opportunities to ban RSI (recursive self improvement) or to drastically reduce the amount of compute that AI companies can use to train future models. Bernie Sanders himself has &lt;a href=&quot;https://www.sanders.senate.gov/op-eds/artificial-intelligence-is-coming-for-the-working-class-we-must-fight-back/&quot;&gt;called&lt;/a&gt; for a nationwide moratorium on data centers. All of this should be on the table.&lt;/p&gt;
 
-&lt;p&gt;AI is a multi-trillion dollar industry that will revolutionize production in a way that will &lt;a href=&quot;https://x.com/hecubian_devil/status/2096284490062569513?s=46&quot;&gt;materially drive class-consciousness&lt;/a&gt;. If that’s not the central focus for socialism this century, then I don’t know what is.&lt;/p&gt;
+&lt;p&gt;AI is a multitrillion-dollar industry that will revolutionize production and could profoundly disempower the working class. If that’s not the central focus for socialism this century, then I don’t know what is.&lt;/p&gt;
+
+&lt;div class=&quot;caption&quot;&gt;
+  &lt;p&gt;Click &lt;a href=&quot;https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0&quot;&gt;here&lt;/a&gt; for detailed methods.&lt;/p&gt;
+&lt;/div&gt;
 </content>
  </entry>
  
