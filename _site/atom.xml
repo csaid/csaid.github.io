@@ -4,13 +4,66 @@
  <title>Chris Said</title>
  <link href="http://localhost:4000/atom.xml" rel="self"/>
  <link href="http://localhost:4000/"/>
- <updated>2026-06-08T09:39:44-04:00</updated>
+ <updated>2026-12-24T09:59:39-05:00</updated>
  <id>http://localhost:4000</id>
  <author>
    <name>Chris Said</name>
    <email></email>
  </author>
 
+ 
+ <entry>
+   <title>Socialists should pull the emergency brake on AI</title>
+   <link href="http://localhost:4000/2026/12/25/socialism-ai/"/>
+   <updated>2026-12-25T00:00:00-05:00</updated>
+   <id>http://localhost:4000/2026/12/25/socialism-ai</id>
+   <content type="html">&lt;p&gt;The people most concerned about advanced AI tend to be technologists and a small community of AI safety researchers.&lt;/p&gt;
+
+&lt;p&gt;But the left should be among the most concerned.&lt;/p&gt;
+
+&lt;p&gt;For over a century, the socialist movement has fought to give ordinary people more economic power. Nothing threatens that more than AI.&lt;/p&gt;
+
+&lt;p&gt;I am not a socialist. But I would like to try, as best I can, to write this essay from the perspective of a socialist.&lt;/p&gt;
+
+&lt;h3 id=&quot;wealth-concentration&quot;&gt;Wealth concentration&lt;/h3&gt;
+
+&lt;p&gt;A major objective for socialists is to reduce the concentration of wealth. Recent socialist initiatives include Bernie Sanders’ wealth tax and a drive to cancel student debt.&lt;/p&gt;
+
+&lt;p&gt;We can estimate how much each of these initiatives would reduce wealth concentration, as measured by the percentage of wealth held by the top 10%. Full student debt cancellation would reduce this number by 0.59 percentage points. The Sanders wealth tax plan would reduce it by 2.2 pp. But AI’s impact on wealth inequality will be several times either of these. According to estimates from the &lt;a href=&quot;https://forecastingresearch.org/research/economic-effects-of-ai#economic-inequality&quot;&gt;Forecasting Research Institute&lt;/a&gt;, AI will make wealth concentration significantly higher between now and 2050. But if we can keep AI development slow rather than rapid, we can soften that effect by 6.5 pp. Slowing AI may therefore be the most effective thing that socialists can do to reduce, or at least stop the increase, of wealth inequality.&lt;/p&gt;
+
+&lt;div class=&quot;wrapper&quot;&gt;
+  &lt;p&gt;&lt;img src=&quot;/assets/2026_socialism_ai/fig_post_wealth.png&quot; class=&quot;inner&quot; style=&quot;position:relative border: #222 2px solid; max-width:100%;&quot; /&gt;&lt;/p&gt;
+  &lt;div class=&quot;caption&quot;&gt;
+    &lt;p&gt;&lt;strong&gt;Figure 1.&lt;/strong&gt; Estimated effect recent socialist initiatives would have on wealth concentration, as measured by the percentage of wealth held by the top 10%. &lt;a href=&quot;https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0&quot;&gt;Detailed methods&lt;/a&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;Now, perhaps someone might wonder if these forecasts about AI are exaggerated. Many prominent socialists believe that dramatic forecasts about the economic impacts of AI are &lt;a href=&quot;https://podcastrex.com/shows/chapo-trap-house/1071-ballroom-blitz-feat-jacob-bacharach-91426&quot;&gt;hype from AI companies desperate to prop up their share price&lt;/a&gt;. But in fact, the forecasts in the above graph come from a mainstream group of academic experts and are quite &lt;a href=&quot;https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0#heading=h.98k4vpd7vykp&quot;&gt;close&lt;/a&gt; to the views of economists, who generally believe that AI’s impact will be curtailed by economic frictions. But even with this conservatism baked in, AI policy still looms larger than any of the other initiatives.&lt;/p&gt;
+
+&lt;h3 id=&quot;labors-share-of-income&quot;&gt;Labor’s share of income&lt;/h3&gt;
+
+&lt;p&gt;A second major objective for socialists is to increase labor’s share of income, so that it is not dominated by capital. Here socialists have focused primarily on unionization, as with the Starbucks and Amazon union drives, and the minimum wage, most famously the &lt;a href=&quot;https://www.cbo.gov/publication/56975&quot;&gt;2021 push for a $15 federal minimum wage&lt;/a&gt;. But as you can see in the chart below, the effect of slow vs rapid AI on labor’s share of income is a couple orders of magnitude larger than either of those initiatives. It is twice the effect that would have been achieved if 1950s union density had been maintained through today. Again, the AI estimate is relatively conservative. For example, &lt;a href=&quot;https://www.anthropic.com/research/working-papers/2026-02&quot;&gt;Korinek&lt;/a&gt; describes a more alarming scenario where labor’s share of income could fall 15 points &lt;em&gt;by 2030.&lt;/em&gt;&lt;/p&gt;
+
+&lt;div class=&quot;wrapper&quot;&gt;
+  &lt;p&gt;&lt;img src=&quot;/assets/2026_socialism_ai/fig_post_labor.png&quot; class=&quot;inner&quot; style=&quot;position:relative border: #222 2px solid; max-width:100%;&quot; /&gt;&lt;/p&gt;
+  &lt;div class=&quot;caption&quot;&gt;
+    &lt;p&gt;&lt;strong&gt;Figure 2.&lt;/strong&gt; Estimated effect recent socialist initiatives would have on labor’s share of income. &lt;a href=&quot;https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0&quot;&gt;Detailed methods&lt;/a&gt;.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h3 id=&quot;what-can-be-done&quot;&gt;What can be done&lt;/h3&gt;
+
+&lt;p&gt;The graphs above show that changing the future course of AI is more impactful towards socialist objectives than other well-known initiatives. This doesn’t mean that socialists should stop focusing on those other initiatives. It means that these initiatives should be adapted to a world of AI and, more directly, that AI should become the central target of any program to increase the economic power of labor.&lt;/p&gt;
+
+&lt;p&gt;Perhaps one might say it’s unfair to compare narrowly focused initiatives around the minimum wage and debt cancellation to the world-historical, and perhaps inevitable, trajectory of AI. Perhaps socialists are right to focus on tractable problems rather than technological trends that may be beyond our control.&lt;/p&gt;
+
+&lt;p&gt;But socialists are an ambitious group. They reject incrementalism and they know how to shift an Overton window. And as Walter Benjamin once &lt;a href=&quot;https://libcom.org/article/concept-history-paralipomena-walter-benjamin&quot;&gt;wrote&lt;/a&gt;, they know that sometimes the most radical thing a passenger can do is pull the emergency brake.&lt;/p&gt;
+
+&lt;p&gt;AI policy sits on an Overton window that is just waiting to be thrown open. Just in the last few months proposals that were previously viewed as too radical have started to gain mainstream interest. There are, for example, opportunities to ban RSI or to drastically reduce the amount of compute that AI companies can use to train future models. Bernie Sanders himself has &lt;a href=&quot;https://www.sanders.senate.gov/op-eds/artificial-intelligence-is-coming-for-the-working-class-we-must-fight-back/&quot;&gt;called&lt;/a&gt; for a nationwide moratorium on data centers. All of this should be on the table.&lt;/p&gt;
+
+&lt;p&gt;AI is a multi-trillion dollar industry that will revolutionize production in a way that will &lt;a href=&quot;https://x.com/hecubian_devil/status/2096284490062569513?s=46&quot;&gt;materially drive class-consciousness&lt;/a&gt;. If that’s not the central focus for socialism this century, then I don’t know what is.&lt;/p&gt;
+</content>
+ </entry>
  
  <entry>
    <title>Dr. Oz as CMS Administrator&#58; A review</title>
@@ -3924,7 +3977,7 @@ text {
 
 &lt;p&gt;As a data scientist, a big part of my job involves picking metrics to optimize and thinking about how to do things as efficiently as possible. With these types of questions on my mind, I recently discovered a totally fascinating book about about economic problems in the USSR and the team of data-driven economists and computer scientists who wanted to solve them. The book is called &lt;a href=&quot;http://www.amazon.com/Red-Plenty-Francis-Spufford/dp/1555976042&quot;&gt;&lt;em&gt;Red Plenty&lt;/em&gt;&lt;/a&gt;. It’s actually written as a novel, weirdly, but it nevertheless presents an accurate economic history of the USSR. It draws heavily on an earlier book from 1973 called &lt;a href=&quot;http://www.amazon.com/Planning-Problems-USSR-Contribution-Mathematical/dp/0521202493&quot;&gt;&lt;em&gt;Planning Problems in the USSR&lt;/em&gt;&lt;/a&gt;, which I also picked up. As I read these books, I couldn’t help but notice some parallels with planning in any modern organization. In what will be familiar to any data scientist today, the second book even includes a quote from a researcher who complained that 90% of his time was spent cleaning the data, and only 10% of his time was spent doing actual modeling!&lt;/p&gt;
 
-&lt;p&gt;Beyond all the interesting parallels to modern data science and operations research, these books helped me understand a lot of interesting things I previously knew very little about, such as linear programming, price equilibria, and Soviet history. This blog post is about I learned.&lt;/p&gt;
+&lt;p&gt;Beyond all the interesting parallels to modern data science and operations research, these books helped me understand a lot of interesting things I previously knew very little about, such as linear programming, price equilibria, and Soviet history. This blog post is about what I learned.&lt;/p&gt;
 
 &lt;h4 style=&quot;text-align: center;&quot;&gt;Balance sheets and manual calculation: Kind of a trainwreck&lt;/h4&gt;
 
