@@ -12,7 +12,7 @@ But the left should be among the most concerned.
 
 For over a century, the socialist movement has fought to give ordinary people more economic power. Much of that power derives from the simple fact that capital owners need workers. If AI substantially reduces capital's dependence on labor, it could undermine one of the most fundamental sources of working-class power.
 
-I'm not a socialist, but I think there is an unusually strong case for slowing AI development on socialist grounds.
+I'm not a socialist, but I think there is an unusually strong case for slowing AI development on socialist grounds. In fact, it should be higher priority for socialists than any other initiative.
 
 ### Wealth concentration
 
