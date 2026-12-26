@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Socialists should pull the emergency brake on AI
-description: Slowing AI would do more for wealth equality and labor's share of income than the wealth tax, debt cancellation, or the minimum wage
-image: /assets/2026_socialism_ai/preview_wealth.png
+description: Slowing AI would do more for labor's share of income and wealth equality than the minimum wage, the wealth tax, or debt cancellation
+image: /assets/2026_socialism_ai/preview_labor.png
 
 ---
 
@@ -14,29 +14,31 @@ For over a century, the socialist movement has fought to give ordinary people mo
 
 I'm not a socialist, but I think there is an unusually strong case for slowing AI development on socialist grounds. In fact, it should be higher priority for socialists than any other initiative.
 
-### Wealth concentration
-
-A major objective for socialists is to reduce the concentration of wealth. Recent socialist initiatives include Bernie Sanders’ wealth tax and a drive to cancel student debt.
-
-We can estimate how much each of these initiatives would reduce wealth concentration, as measured by the percentage of wealth held by the top 10%. Full student debt cancellation would reduce this number by 0.59 percentage points. The Sanders wealth tax plan would reduce it by 2.5 pp. But AI’s impact on wealth inequality will be several times either of these. According to estimates from the [Forecasting Research Institute](https://forecastingresearch.org/research/economic-effects-of-ai#economic-inequality), AI will make wealth concentration significantly higher between now and 2050. But if we can keep AI development slow rather than rapid, we can soften that effect by 6.5 pp. Slowing AI may therefore be the most effective thing that socialists can do to reduce, or at least stop the increase, of wealth inequality.
-
-<div class="wrapper">
-  <img src='/assets/2026_socialism_ai/fig_post_wealth.png' class="inner" style="position:relative border: #222 2px solid; max-width:100%;" >
-  <div class="caption"> **Figure 1.** Estimated effect recent socialist initiatives would have on wealth concentration, as measured by the percentage of wealth held by the top 10%. [Detailed methods](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0).
-  </div>
-</div>
-
-Now, perhaps someone might wonder if these forecasts about AI are exaggerated. Many prominent socialists believe that dramatic forecasts about the economic impacts of AI are [hype](https://archive.li/GZg8F) [from AI companies](https://podscripts.co/podcasts/chapo-trap-house/1047-lets-lose-lots-of-money-feat-ed-zitron-62226) [desperate](https://podcastrex.com/shows/chapo-trap-house/1071-ballroom-blitz-feat-jacob-bacharach-91426) [to prop up](https://archive.li/4qF3I#selection-861.51-869.478) [their share price](https://www.counterpunch.org/2026/09/18/ai-bubble-economics-the-coming-crash-and-the-day-after/). But in fact, the forecasts in the above graph come from a mainstream group of academic experts and are [close](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0#heading=h.98k4vpd7vykp) to the views of economists, who generally believe that AI’s impact will be curtailed by economic frictions. But even with this conservatism baked in, AI policy still looms larger than any of the other initiatives.
-
 ### Labor’s share of income
 
-A second major objective for socialists is to increase labor’s share of income, so that it is not dominated by capital. Here socialists have focused primarily on unionization, as with the Starbucks and Amazon union drives, and the minimum wage, most famously the [2021 push for a $15 federal minimum wage](https://www.cbo.gov/publication/56975). But as you can see in the chart below, the effect of slow versus rapid AI on labor’s share of income is a couple orders of magnitude larger than either of those initiatives. It is twice the effect that would have been achieved if 1950s union density had been maintained through today. Again, the AI estimate is relatively conservative. For example, [Korinek](https://www.anthropic.com/research/working-papers/2026-02) describes a more alarming scenario where labor’s share of income could fall 15 pp *by 2030.*
+A major objective for socialists is to increase labor’s share of income, so that it is not dominated by capital. Recent socialist initiatives include union drives and a federal $15 minimum wage.
+
+We can estimate how much each of these initiatives would increase labor's share of income. The Starbucks and Amazon union drives have increased this metric by 0.002 pp. A $15 minimum wage would increase it by 0.14 pp. And the right-to-work ban in the PRO act would increase it by 0.24 pp. But AI’s impact on labor's share of income will be several times any of these. According to estimates from the [Forecasting Research Institute](https://forecastingresearch.org/research/economic-effects-of-ai#economic-inequality), AI will make labor's share of income significantly lower between now and 2030. But if we can slow AI development, experts estimate we can soften that effect by 0.80 pp. Slowing AI may therefore be the most effective thing that socialists can do to increase, or at least stop the decrease, of labor's share of income.
+
 
 <div class="wrapper">
   <img src='/assets/2026_socialism_ai/fig_post_labor.png' class="inner" style="position:relative border: #222 2px solid; max-width:100%;" >
-  <div class="caption"> **Figure 2.** Estimated effect recent socialist initiatives would have on labor’s share of income. [Detailed methods](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0).
+  <div class="caption"> **Figure 1.** Estimated effect recent socialist initiatives would have on labor’s share of income. [Detailed methods](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0).
   </div>
 </div>
+
+Now, perhaps someone might wonder if these forecasts about AI are exaggerated. Many prominent socialists believe that dramatic forecasts about the economic impacts of AI are [hype](https://archive.li/GZg8F) [from AI companies](https://podscripts.co/podcasts/chapo-trap-house/1047-lets-lose-lots-of-money-feat-ed-zitron-62226) [desperate](https://podcastrex.com/shows/chapo-trap-house/1071-ballroom-blitz-feat-jacob-bacharach-91426) [to prop up](https://archive.li/4qF3I#selection-861.51-869.478) [their share price](https://www.counterpunch.org/2026/09/18/ai-bubble-economics-the-coming-crash-and-the-day-after/). But in fact, the forecasts in the above graph come from a mainstream group of experts and are [close](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0) to the views of economists, who generally believe that AI’s impact will be curtailed by economic frictions, by default. Even with this conservatism baked in, AI policy still looms larger than any of the other initiatives.
+
+### Wealth concentration
+
+A second objective for socialists is to reduce the concentration of wealth, often measured as the percentage of wealth held by the top 10%. Here socialists have focused on wealth taxes and the cancellation of student debt. But as you can see in the chart below, slowing AI will have a larger effect on wealth concentration by 2030 than those initiatives. It will be about twice as large as the Bernie Sanders's wealth tax plan and twice as large as full cancellation of student debt.
+
+<div class="wrapper">
+  <img src='/assets/2026_socialism_ai/fig_post_wealth.png' class="inner" style="position:relative border: #222 2px solid; max-width:100%;" >
+  <div class="caption"> **Figure 2.** Estimated effect recent socialist initiatives would have on wealth concentration, as measured by the percentage of wealth held by the top 10%. [Detailed methods](https://docs.google.com/document/d/1niNfx-kWxXx9mR9O79Pqq0jekr7_sAxzOsT_9IBY-kE/edit?tab=t.0).
+  </div>
+</div>
+
 
 ### What can be done
 
